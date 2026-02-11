@@ -1,0 +1,68 @@
+body {
+  background: #0f172a;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #e5e7eb;
+}
+
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form {
+  display: flex;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.form input,
+.form select {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+}
+
+.form button {
+  padding: 8px 14px;
+  background: #22c55e;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.book {
+  background: #1e293b;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.actions button {
+  margin-left: 6px;
+}
+.status {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.status-lido {
+  background: #16a34a;
+  color: #dcfce7;
+}
+
+.status-nao-lido {
+  background: #dc2626;
+  color: #fee2e2;
+}
